@@ -1,6 +1,6 @@
-This software uses the following open source Python modules:
+List of Python modules this software uses and their respective licenses:
 
-* flask
+* flask: BSD 3-Clause "New" or "Revised" License
 * flask-limiter
 * flask-session
 * tornado
